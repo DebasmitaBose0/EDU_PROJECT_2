@@ -1,0 +1,10 @@
+{
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/(dashboard)/[workspaceSlug]/page": "app/(dashboard)/[workspaceSlug]/page.js",
+  "/(dashboard)/[workspaceSlug]/analytics/page": "app/(dashboard)/[workspaceSlug]/analytics/page.js",
+  "/(dashboard)/[workspaceSlug]/settings/members/page": "app/(dashboard)/[workspaceSlug]/settings/members/page.js",
+  "/invites/[token]/page": "app/invites/[token]/page.js",
+  "/(dashboard)/[workspaceSlug]/settings/billing/page": "app/(dashboard)/[workspaceSlug]/settings/billing/page.js",
+  "/admin/page": "app/admin/page.js"
+}

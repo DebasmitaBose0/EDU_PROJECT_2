@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/[workspaceSlug]/analytics/page": "app/(dashboard)/[workspaceSlug]/analytics/page.js"
+}

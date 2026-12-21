@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/[workspaceSlug]/settings/billing/page": "app/(dashboard)/[workspaceSlug]/settings/billing/page.js"
+}

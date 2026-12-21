@@ -1,0 +1,25 @@
+{
+  "name": "multi-tenant-saas-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:shared": "npm --workspace @saas/shared run build",
+    "build:api": "npm --workspace @saas/api run build",
+    "build:web": "npm --workspace @saas/web run build",
+    "build": "npm run build:shared && npm run build:api && npm run build:web",
+    "dev:api": "npm --workspace @saas/api run dev",
+    "dev:web": "npm --workspace @saas/web run dev",
+    "prisma:generate": "npm --workspace @saas/api run prisma:generate",
+    "prisma:migrate": "npm --workspace @saas/api run prisma:migrate",
+    "prisma:seed": "npm --workspace @saas/api run prisma:seed",
+    "typecheck": "npm run build:shared && npm --workspace @saas/api run typecheck && npm --workspace @saas/web run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
