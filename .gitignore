@@ -1,3 +1,29 @@
-/node_modules
-/.env
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables (keep .env.example)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Next.js build output & trace logs
+.next/
+**/.next/
+out/
+
+# TypeScript build output
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Note: Remove or keep /docs depending on whether you want docs/PROJECT_REPORT.md pushed to GitHub
 /docs
